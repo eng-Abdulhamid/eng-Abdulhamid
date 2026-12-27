@@ -1,6 +1,10 @@
-### Abdulhamid Abusaada
+## Abdulhamid Abusaada
 
-I build backend systems with C# and ASP.NET Core.  I’ve solved **more than 350 programming problems** through coursework and independent practice, from implementing linked lists in C++ to writing SQL queries across multiple tables.
+**Software Engineer** · London, UK
+
+I build applications in C# and C++.  I’m particularly interested in how databases and APIs work together in ASP.NET Core applications.
+
+I’ve solved **more than 350 programming problems** through coursework and independent practice, from implementing linked lists in C++ to writing SQL queries across multiple tables.
 
 I’m studying for a [BSc (Hons) in Computer Science](https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-computer-science) at University of the Arts London (UAL).  QS ranked UAL [second in the world for Art and Design in 2026](https://www.arts.ac.uk/about-ual/press-office/stories/qs-world-rankings-2026).
 
