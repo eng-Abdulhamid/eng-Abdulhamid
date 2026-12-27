@@ -1,14 +1,28 @@
-<img align="right" src="./portrait.png" width="132" alt="Abdulhamid Abusaada">
-
 ### Abdulhamid Abusaada
 
-I study Computer Science at University of the Arts London.  I work mainly on backend systems with C# and ASP.NET Core.
+I build backend systems with C# and ASP.NET Core.  I’ve solved **more than 350 programming problems** through coursework and independent practice, from implementing linked lists in C++ to writing SQL queries across multiple tables.
 
-Before I wrote my first line of code, I worked through 50 problems using flowcharts.  I still start with the problem, then design the database around the rules the system needs to follow.
-
-I am currently learning Entity Framework Core and getting more practice building APIs.
+I’m studying for a [BSc (Hons) in Computer Science](https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-computer-science) at University of the Arts London (UAL).  QS ranked UAL [second in the world for Art and Design in 2026](https://www.arts.ac.uk/about-ual/press-office/stories/qs-world-rankings-2026).
 
 [abdulhamid.uk](https://abdulhamid.uk)
+
+### December 2026
+
+I’m in my first year at UAL’s Creative Computing Institute.  Alongside my degree, I’m working through **HTML Deep Dive**, exploring how browsers render a page and how semantic HTML gives it structure.  I’ve been looking at how browsers use `srcset` to choose which image to download for different screen sizes.
+
+| Course | Progress | Estimated study time |
+| --- | --- | ---: |
+| [Git & GitHub for Beginners](https://github.com/eng-Abdulhamid/AbdulhamidSite/blob/main/src/assets/images/certifications/certificate-git-and-github.webp) | Completed in December 2026 | **15 hours** |
+| HTML Deep Dive | 77% complete | **16 hours so far** |
+
+These estimates include video lessons, reading, quizzes and practical work.
+
+### Goals for January and February 2027
+
+* Build **ASP.NET Core APIs** and use **Entity Framework Core** to read and update records in a database.
+* Finish **HTML Deep Dive** and learn to use **CSS and JavaScript** to build a page that fetches data from one of those APIs.
+* Write a **Windows service** in C# to automate a recurring task on **Windows Server**.
+* Implement **advanced data structures** and compare how much time and memory they use.
 
 ### Selected projects
 
